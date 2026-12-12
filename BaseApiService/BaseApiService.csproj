@@ -3,11 +3,11 @@
 		<RepositoryUrl>https://github.com/EnaEd/BaseApiService.git</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<PackageProjectUrl>https://github.com/EnaEd/BaseApiService</PackageProjectUrl>
-		<TargetFramework>net5.0</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
 		<Authors>edena</Authors>
 		<PackageTags>Api,webapi,baseapi</PackageTags>
 		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-		<Version>1.0.4</Version>
+		<Version>1.10.0</Version>
 
 	</PropertyGroup>
 
