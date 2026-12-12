@@ -23,7 +23,8 @@ jobs:
       - name: Pack
         run: |
           VERSION=${GITHUB_REF_NAME#v}
-          dotnet pack BaseApiService/BaseApiService.csproj -c Release -o artifacts -p:PackageVersion=$VERSION
+          dotnet build BaseApiService/BaseApiService.csproj -c Release -p:GeneratePackageOnBuild=false -p:Version=$VERSION
+          dotnet pack BaseApiService/BaseApiService.csproj -c Release --no-build -o artifacts -p:GeneratePackageOnBuild=false -p:Version=$VERSION
 
       - name: NuGet login
         id: login
