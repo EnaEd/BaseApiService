@@ -8,6 +8,7 @@
 		<PackageTags>Api,webapi,baseapi</PackageTags>
 		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 		<Version>1.10.0</Version>
+		<Nullable>enable</Nullable>
 
 	</PropertyGroup>
 
